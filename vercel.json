@@ -1,0 +1,5 @@
+{
+  "buildCommand": "mkdir -p dist && cp public/monu-mishra-portfolio.html dist/index.html && cp public/monu-mishra-portfolio.html dist/monu-mishra-portfolio.html",
+  "outputDirectory": "dist",
+  "framework": null
+}
